@@ -14,11 +14,9 @@ Handles:
 * Reminders & auto-close
 * Welcome ticket logging
 * Reservation integration for clan seats
-
 Everything in this system is flow-based, feature-flag controlled, and driven by the onboarding sheet’s questions and schema.
 
-
-### **2. Promo / Move / Leadership Ticket System**
+## **2. Promo / Move / Leadership Ticket System**
 Covers:
 * Clan move requests
 * Promotions
@@ -28,11 +26,9 @@ Covers:
 * Summary embed handling
 * Promo ticket sheet logging
 * Closure & thread renaming rules
-
 The behavior mirrors the welcome system but uses a separate watcher, markers, and question schema.
 
-
-### **3. Recruitment, Placement & Reservations System**
+## **3. Recruitment, Placement & Reservations System**
 Includes:
 * Recruiter tools (`!clansearch`, `!clan`, `!clanmatch`)
 * Daily Recruiter Update
@@ -40,22 +36,18 @@ Includes:
 * Recruitment feature toggles
 * Seat reservations (`!reserve`, `!reservations`)
 * Reservation reminders and auto-release cronjobs
-
 This entire domain is powered by the recruitment sheet, reservations sheet, and placement modules.
 
-
-### **4. Community Systems (Shard Tracker, Clan Profiles, Panels)**
+## **4. Community Systems (Shard Tracker, Clan Profiles, Panels)**
 Includes:
 * Community-facing shard mercy tracker
 * Shard panel and stash updating
 * Clan profile cards (crest toggle)
 * Member-facing clan search
 * Server map and “Who We Are” roster
-
 These features primarily serve regular members and community visibility.
 
-
-### **5. CoreOps & Infrastructure (The Bot’s Skeleton)**
+## **5. CoreOps & Infrastructure (The Bot’s Skeleton)**
 Handles:
 * Health checks
 * Environment snapshots
@@ -67,11 +59,9 @@ Handles:
 * Persistent view registration
 * Permission syncing
 * Cleanup jobs
-
 This is the invisible engine that keeps the bot stable, responsive, and operational across thousands of interactions.
 
-
-### **The Entrypoint: app.py**
+## **The Entrypoint: app.py**
 All cogs and systems load through `app.py`, which:
 * Builds the bot
 * Applies mention routing
@@ -84,7 +74,6 @@ All cogs and systems load through `app.py`, which:
 ***
 
 # **Summary**
-
 If you’re an admin, you can think of Woadkeeper as:
 * **Your greeter** (welcome tickets)
 * **Your receptionist** (promo/move tickets)
@@ -93,6 +82,5 @@ If you’re an admin, you can think of Woadkeeper as:
 * **Your archivist** (ticket logs, reports, sheet sync)
 * **Your housekeeper** (cleanup, permission sync, keepalive)
 * **Your system administrator** (CoreOps health/config/refresh/reload)
-
 Every part of the bot falls into one of these domains.
 This section is intentionally descriptive — no action items yet.
