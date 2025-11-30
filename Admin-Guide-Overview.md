@@ -1,10 +1,8 @@
 # **Admin Guide — Overview**
-
 This section provides a high-level but **fully technical** map of what Woadkeeper is, how it’s structured internally, and how its subsystems fit together.
 Everything else in the Admin Guide builds on this page.
 
 Admins should read this page when:
-
 * The bot behaves oddly
 * A subsystem is not triggering
 * You need to identify where a flow lives in the repo
@@ -12,7 +10,6 @@ Admins should read this page when:
 
 # **1. What Woadkeeper Is (Admin-Level Definition)**
 Woadkeeper is a **multi-module Discord service** composed of:
-
 * **Onboarding Systems**
   (Welcome + Promo + Leadership Move)
 * **Recruitment Systems**
@@ -179,29 +176,29 @@ Logs, fallbacks, config mismatches, permission errors.
 # **5. Global Debugging Principles**
 Across all subsystems, Woadkeeper fails in predictable categories:
 ### **1) ENV mismatches**
-Wrong channel ID
-Wrong Ticket Tool bot ID
-Wrong Sheet ID
+* Wrong channel ID
+* Wrong Ticket Tool bot ID
+* Wrong Sheet ID
 ### **2) Sheet structure issues**
-Renamed tabs
-Renamed columns
-Merged cells
-Missing values
-Toggles off
+* Renamed tabs
+* Renamed columns
+* Merged cells
+* Missing values
+* Toggles off
 ### **3) Permissions**
-Bot can’t post, embed, rename threads, or view channels.
+* Bot can’t post, embed, rename threads, or view channels.
 ### **4) Watcher inactivity**
-Feature toggles off
-Parent channel mismatch
-Name pattern mismatch
+* Feature toggles off
+* Parent channel mismatch
+* Name pattern mismatch
 ### **5) UI failures**
-User deleted panel message
-Bot lost persistent views
-Discord component outage
+* User deleted panel message
+* Bot lost persistent views
+* Discord component outage
 ### **6) Scheduler failures**
-Cleanup not running
-Reservations not updating
-Keepalive not pinging
+* Cleanup not running
+* Reservations not updating
+* Keepalive not pinging
 These categories apply to **all subsystems** and form the basis of your troubleshooting.
 A detailed troubleshooting table will appear as its own page later.
 
