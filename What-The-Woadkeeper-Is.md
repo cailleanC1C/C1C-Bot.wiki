@@ -61,7 +61,7 @@ Handles:
 * Cleanup jobs
 This is the invisible engine that keeps the bot stable, responsive, and operational across thousands of interactions.
 
-## **The Entrypoint: app.py**
+##  **The Entrypoint: app.py**
 All cogs and systems load through `app.py`, which:
 * Builds the bot
 * Applies mention routing
@@ -73,7 +73,7 @@ All cogs and systems load through `app.py`, which:
 
 ***
 
-# **Summary**
+## **Summary**
 If you’re an admin, you can think of Woadkeeper as:
 * **Your greeter** (welcome tickets)
 * **Your receptionist** (promo/move tickets)
