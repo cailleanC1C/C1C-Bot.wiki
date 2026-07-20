@@ -201,8 +201,8 @@ Merged cells will break the writer.
 # **7. Commands Related to This System**
 Admins/staff may use:
 ### **Admin**
-* `!reboot` — restart bot, re-register persistent views
-* `!reload` — refresh sheet caches
+* `!reload` - refresh sheet caches
+* `!reload --reboot` - restart bot, re-register persistent views
 ### **Staff/Recruiters**
 * Retry Summary Button (not a command, but important)
 * Close ticket → triggers watcher
