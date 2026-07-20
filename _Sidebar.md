@@ -1,16 +1,17 @@
-* [[Home]]
+**The Woadkeeper**
 
-* **Admin Guide**
-  * [[Admin Guide Overview]]
-  * [[Admin Guide 1. Welcome & Onboarding System]]
-  * [[Admin Guide 2. Promo, Move & Leadership System]]
-  * [[Admin Guide 3. Recruitment Tools]]
-  * [[Admin Guide 4. Placement & Reservations]]
-  * [[Admin Guide 5. Clan Search & Profiles]]
-  * [[Admin Guide 6. Shard System]]
-  * [[Admin Guide 7. Server Map & Who-We-Are]]
-  * [[Admin Guide 8. CoreOps (Admin Commands)]]
-  * [[Admin Guide 9. Ops Watchers & Schedulers]]
-  * [[Admin Guide 10. Config (ENV & Sheets)]]
-  * [[Admin-Guide-11.-Community-Features-&-Events]]
-  * [[Admin Guide Troubleshooting Table]]
+- [[Home]]
+- [[Command Reference]]
+- [[Feature Index]]
+- [[Sheets & Config Reference]]
+- [[Operations Runbook]]
+- [[CoreOps & Runtime]]
+- [[Onboarding & Ticket Flows]]
+- [[Recruitment & Clan Tools]]
+- [[Placement & Reservations]]
+- [[Housekeeping & Maintenance]]
+- [[Community Features & Events]]
+- [[Discord Roles & Permissions]]
+- [[Troubleshooting]]
+
+Doc last updated: 2026-07-20 (v0.9.8.2)
