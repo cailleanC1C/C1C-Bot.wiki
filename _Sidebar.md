@@ -12,4 +12,5 @@
   * [[Admin Guide 8. CoreOps (Admin Commands)]]
   * [[Admin Guide 9. Ops Watchers & Schedulers]]
   * [[Admin Guide 10. Config (ENV & Sheets)]]
+  * [[Admin-Guide-11.-Community-Features-&-Events]]
   * [[Admin Guide Troubleshooting Table]]
